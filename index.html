@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action 'none'; base-uri 'none'">
+<title>Contabilidad GP</title>
+<meta name="theme-color" content="#DCE8F4">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<noscript>Esta página necesita JavaScript.</noscript>
+
+<main id="entrada" class="entrada">
+  <form id="form-pin">
+    <img src="img/logo-gp.webp" alt="Fotografía y Video GP" width="440" height="223">
+    <h1>Contabilidad</h1>
+    <label for="pin">Escribe el PIN</label>
+    <input id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="12" required>
+    <p id="error-pin" class="error" role="alert"></p>
+    <button class="boton" type="submit">Entrar</button>
+  </form>
+</main>
+
+<div id="app" hidden>
+  <header class="barra"><img src="img/logo-gp.webp" alt="Fotografía y Video GP" width="440" height="223"><button type="button" id="salir" class="enlace">Salir</button></header>
+  <main id="contenido">
+    <div class="acciones">
+      <button type="button" class="boton" data-nuevo="trabajo">Anotar trabajo</button>
+      <button type="button" class="boton oscuro" data-nuevo="gasto">Anotar gasto</button>
+    </div>
+    <div id="fechas" class="fechas"></div>
+    <section id="cifras" class="cifras"></section>
+    <div id="filtros" class="filtros" role="group" aria-label="Qué quieres ver"></div>
+    <section id="lista"></section>
+    <p class="pie"><button type="button" class="enlace" id="ver-papelera"></button></p>
+  </main>
+</div>
+
+<dialog id="ventana" aria-labelledby="titulo"></dialog>
+<div id="aviso" class="aviso" role="status"></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
